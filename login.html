@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login | Isabella Lash Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#ffd6e8,#ffffff);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    height:100vh;
+
+}
+
+.login{
+
+    width:380px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    text-align:center;
+
+}
+
+.login img{
+
+    width:120px;
+
+    margin-bottom:20px;
+
+}
+
+.login h2{
+
+    color:#E91E63;
+
+    margin-bottom:10px;
+
+}
+
+.login p{
+
+    color:#777;
+
+    margin-bottom:30px;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:18px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:14px;
+
+    background:#E91E63;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#c2185b;
+
+}
+
+a{
+
+    display:block;
+
+    margin-top:20px;
+
+    text-decoration:none;
+
+    color:#E91E63;
+
+}
+
+.error{
+
+    color:red;
+
+    margin-top:15px;
+
+    display:none;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login">
+
+<img src="img/logo.png" alt="Logo">
+
+<h2>Iniciar Sesión</h2>
+
+<p>Panel de Administración</p>
+
+<input type="text" id="usuario" placeholder="Usuario">
+
+<input type="password" id="clave" placeholder="Contraseña">
+
+<button onclick="ingresar()">
+
+Ingresar
+
+</button>
+
+<p class="error" id="error">
+
+Usuario o contraseña incorrectos
+
+</p>
+
+<a href="index.html">
+
+← Volver al inicio
+
+</a>
+
+</div>
+
+<script>
+
+function ingresar(){
+
+let usuario=document.getElementById("usuario").value;
+
+let clave=document.getElementById("clave").value;
+
+if(usuario==="admin" && clave==="12345"){
+
+window.location="admin.html";
+
+}else{
+
+document.getElementById("error").style.display="block";
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>

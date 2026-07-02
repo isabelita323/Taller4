@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Administrador</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+header{
+
+background:#E91E63;
+color:white;
+padding:20px;
+text-align:center;
+
+}
+
+main{
+
+width:90%;
+max-width:1000px;
+margin:30px auto;
+
+}
+
+.tarjetas{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+margin-bottom:40px;
+
+}
+
+.card{
+
+background:white;
+padding:25px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
+
+}
+
+.card h3{
+
+color:#E91E63;
+
+}
+
+.tabla{
+
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
+
+}
+
+.barra{
+
+display:flex;
+justify-content:space-between;
+margin-bottom:20px;
+
+}
+
+input{
+
+padding:10px;
+width:250px;
+
+}
+
+.agregar{
+
+background:#E91E63;
+color:white;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+border-radius:5px;
+
+}
+
+table{
+
+width:100%;
+border-collapse:collapse;
+
+}
+
+th{
+
+background:#E91E63;
+color:white;
+padding:12px;
+
+}
+
+td{
+
+padding:12px;
+text-align:center;
+border-bottom:1px solid #ddd;
+
+}
+
+.editar{
+
+background:#4CAF50;
+color:white;
+border:none;
+padding:8px 12px;
+border-radius:5px;
+cursor:pointer;
+
+}
+
+.eliminar{
+
+background:#F44336;
+color:white;
+border:none;
+padding:8px 12px;
+border-radius:5px;
+cursor:pointer;
+
+}
+
+button{
+
+margin:2px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Panel Administrador</h1>
+
+<p>Bienvenida Isabella</p>
+
+</header>
+
+<main>
+
+<div class="tarjetas">
+
+<div class="card">
+<h3>Clientes</h3>
+<p>25</p>
+</div>
+
+<div class="card">
+<h3>Servicios</h3>
+<p>10</p>
+</div>
+
+<div class="card">
+<h3>Citas</h3>
+<p>12</p>
+</div>
+
+<div class="card">
+<h3><a href="login.html" style="text-decoration:none;color:#E91E63;">Cerrar Sesión</a></h3>
+</div>
+
+</div>
+
+<div class="tabla">
+
+<h2>Gestión de Clientes</h2>
+
+<br>
+
+<div class="barra">
+
+<input type="text" placeholder="Buscar cliente">
+
+<button class="agregar">Agregar Cliente</button>
+
+</div>
+
+<table>
+
+<tr>
+
+<th>Nombre</th>
+<th>Teléfono</th>
+<th>Servicio</th>
+<th>Acciones</th>
+
+</tr>
+
+<tr>
+
+<td>Laura Pérez</td>
+<td>3234607800</td>
+<td>Híbridas</td>
+
+<td>
+
+<button class="editar">Editar</button>
+
+<button class="eliminar">Eliminar</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Ana Torres</td>
+<td>3204589632</td>
+<td>Clásicas</td>
+
+<td>
+
+<button class="editar">Editar</button>
+
+<button class="eliminar">Eliminar</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>María Gómez</td>
+<td>3107854125</td>
+<td>Volumen Ruso</td>
+
+<td>
+
+<button class="editar">Editar</button>
+
+<button class="eliminar">Eliminar</button>
+
+</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</main>
+
+</body>
+</html>
